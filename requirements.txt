@@ -1,0 +1,13 @@
+# Uygulama
+streamlit>=1.50,<2.0
+
+# Veri ve API
+numpy>=1.26,<3.0
+pandas>=2.0,<4.0
+requests>=2.31,<3.0
+python-dotenv>=1.0,<2.0
+
+# Notebook ve grafikler
+matplotlib>=3.8,<4.0
+jupyter>=1.0,<2.0
+ipykernel>=6.29,<7.0

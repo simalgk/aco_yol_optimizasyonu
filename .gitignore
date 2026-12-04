@@ -1,0 +1,34 @@
+# API anahtarlari ve gizli ayarlar
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.streamlit/secrets.*
+!.streamlit/secrets.toml.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Test ve araclar
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Derleme / gecici dosyalar
+build/
+dist/
+*.log
+.DS_Store
+Thumbs.db
+
+# Proje ciktisi
+figure/
